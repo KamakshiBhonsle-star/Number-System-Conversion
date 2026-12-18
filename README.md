@@ -69,5 +69,5 @@ conversion, return to the main menu, or exit.
 
 ## Author
 
-Created as a C programming project for learning number-system
-conversions.
+Created by Kamakshi Bhonsle
+
